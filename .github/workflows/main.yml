@@ -5,6 +5,12 @@ on:
     branches:
       - master
 
+# Tina saves content and uploads as separate commits seconds apart; without
+# this, overlapping runs race on the push to the Pages repo and one fails.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-22.04
