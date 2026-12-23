@@ -3,7 +3,7 @@ blocks:
   - name: Header Pictures
     slides:
       - name: nächste Termine
-        picture: /uploads/schlossweihnacht-2026.jpg
+        picture: /uploads/Danke2026.jpg
       - name: kind
         picture: /uploads/child-251920_1920.jpg
         text: Nachhaltige Entwicklung in Uganda
